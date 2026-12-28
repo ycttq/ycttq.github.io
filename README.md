@@ -13,6 +13,7 @@ A single static HTML page with hand-written CSS. No executable JavaScript, build
 - `stylesheet.css` — layout, typography, light/dark themes, responsive and print styles
 - `image/kai.jpg` — optimized portrait (900 × 1200)
 - `image/favicon.svg` — site icon
+- `image/publications/` — publication thumbnails (one official graphical abstract and two original schematics)
 
 ## Updating publications
 
@@ -30,6 +31,16 @@ Current publication list (checked against Google Scholar, Crossref/OpenAlex, and
 1. *Defense penetration strategy for inferior USV based on reach-avoid game under complex target region* — Nonlinear Dynamics 113(12), 15155–15169 (2025). DOI: `10.1007/s11071-025-10932-8`
 2. *Stock price prediction based on morphological similarity clustering and hierarchical temporal memory* — IEEE Access 9, 67241–67248 (2021). DOI: `10.1109/ACCESS.2021.3077004`
 3. *The implementation of a practical agricultural big data system* — IEEE 5th International Conference on Computer and Communications (ICCC), 1955–1959 (2019). DOI: `10.1109/ICCC47050.2019.9064475`
+
+## Publication thumbnails
+
+Each entry in the publication list begins with a 16:10 thumbnail:
+
+- `image/publications/stock-htm-graphical-abstract.jpg` is the official graphical abstract from the IEEE Access article (the article is CC BY), retrieved from [IEEE Xplore](https://ieeexplore.ieee.org/document/9420698).
+- `image/publications/usv-reach-avoid.svg` is an original schematic drawn for this page from the abstract of the Nonlinear Dynamics paper, illustrating the defender security region, target region, penetration point, and the two-stage NPC → PAC strategy.
+- `image/publications/agricultural-big-data.svg` is an original schematic drawn for this page from the abstract of the IEEE ICCC paper, showing the collect → store → analyze → visualize pipeline.
+
+The credit line below the publications states this explicitly. The two SVGs are text-editable and can be replaced with figures from the publisher PDFs if the authors prefer to use the original paper artwork.
 
 ## Local preview
 
