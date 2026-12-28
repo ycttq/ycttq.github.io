@@ -24,7 +24,7 @@ When updating the list:
 
 1. Check the paper against the Google Scholar profile and the publisher page.
 2. Keep the title, author order, venue, volume/issue, pages, year, and DOI exact.
-3. Update the “last checked” line below the list and the footer date.
+3. Update the “Last updated” date in the footer.
 
 Current publication list (checked against Google Scholar, Crossref/OpenAlex, and publisher DOI records):
 
@@ -39,8 +39,6 @@ Each entry in the publication list begins with a 16:10 thumbnail:
 - `image/publications/usv-reach-avoid.svg` is an original schematic drawn for this page from the abstract of the Nonlinear Dynamics paper, illustrating the defender security region, target region, penetration point, and the two-stage NPC → PAC strategy. It can be replaced with a paper figure once the full text is available.
 - `image/publications/stock-htm-fig4.webp` is Figure 4, “Overview of the experiment process,” cropped and rendered from the open-access IEEE Access paper (CC BY 4.0), retrieved from [IEEE Xplore](https://ieeexplore.ieee.org/document/9420698).
 - `image/publications/agricultural-big-data-fig1.webp` is Figure 1, “System architecture,” extracted from the author-provided copy of the IEEE ICCC paper and converted to WebP.
-
-The credit line below the publications states the provenance of each thumbnail.
 
 ## Local preview
 
