@@ -13,7 +13,7 @@ A single static HTML page with hand-written CSS. No executable JavaScript, build
 - `stylesheet.css` — layout, typography, light/dark themes, responsive and print styles
 - `image/kai.jpg` — optimized portrait (900 × 1200)
 - `image/favicon.svg` — site icon
-- `image/publications/` — publication thumbnails (one official graphical abstract and two original schematics)
+- `image/publications/` — publication thumbnails (two figures from the papers and one original schematic)
 
 ## Updating publications
 
@@ -36,11 +36,11 @@ Current publication list (checked against Google Scholar, Crossref/OpenAlex, and
 
 Each entry in the publication list begins with a 16:10 thumbnail:
 
-- `image/publications/stock-htm-graphical-abstract.jpg` is the official graphical abstract from the IEEE Access article (the article is CC BY), retrieved from [IEEE Xplore](https://ieeexplore.ieee.org/document/9420698).
-- `image/publications/usv-reach-avoid.svg` is an original schematic drawn for this page from the abstract of the Nonlinear Dynamics paper, illustrating the defender security region, target region, penetration point, and the two-stage NPC → PAC strategy.
-- `image/publications/agricultural-big-data.svg` is an original schematic drawn for this page from the abstract of the IEEE ICCC paper, showing the collect → store → analyze → visualize pipeline.
+- `image/publications/usv-reach-avoid.svg` is an original schematic drawn for this page from the abstract of the Nonlinear Dynamics paper, illustrating the defender security region, target region, penetration point, and the two-stage NPC → PAC strategy. It can be replaced with a paper figure once the full text is available.
+- `image/publications/stock-htm-fig4.webp` is Figure 4, “Overview of the experiment process,” cropped and rendered from the open-access IEEE Access paper (CC BY 4.0), retrieved from [IEEE Xplore](https://ieeexplore.ieee.org/document/9420698).
+- `image/publications/agricultural-big-data-fig1.webp` is Figure 1, “System architecture,” extracted from the author-provided copy of the IEEE ICCC paper and converted to WebP.
 
-The credit line below the publications states this explicitly. The two SVGs are text-editable and can be replaced with figures from the publisher PDFs if the authors prefer to use the original paper artwork.
+The credit line below the publications states the provenance of each thumbnail.
 
 ## Local preview
 
@@ -57,7 +57,7 @@ The page is a from-scratch static implementation that replaces the earlier Jon B
 
 - [Yaoyao Liu — personal-website](https://github.com/yaoyao-liu/personal-website): text-first academic hierarchy and publication-centric organisation.
 - [Wenlong Huang — huangwl18.github.io](https://github.com/huangwl18/huangwl18.github.io): warm off-white ground, serif display type, and a quiet VLA/robotics presentation.
-- [Yuheng Yang — wzsyyh.github.io](https://github.com/wzsyyh/wzsyyh.github.io): no-thumbnail publication list with a year column, fine rules, and light/dark themes.
+- [Yuheng Yang — wzsyyh.github.io](https://github.com/wzsyyh/wzsyyh.github.io): publication metadata hierarchy, fine rules, and light/dark themes.
 - [Plain-Academic](https://github.com/mavroudisv/plain-academic): the case for a single, dependency-light academic page.
 
 Kept intentionally small: no executable JavaScript, no external fonts or CDN assets, one CSS file, one optimized portrait, and one small SVG favicon.
